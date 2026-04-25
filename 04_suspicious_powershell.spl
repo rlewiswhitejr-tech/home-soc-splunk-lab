@@ -1,0 +1,1 @@
+index=main powershell ("-enc" OR "EncodedCommand" OR "IEX" OR "DownloadString" OR "Invoke-WebRequest" OR "bypass") | table _time host user CommandLine Message

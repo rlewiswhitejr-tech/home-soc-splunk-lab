@@ -1,0 +1,10 @@
+# Example Splunk Universal Forwarder outputs.conf
+# Replace 127.0.0.1 with your Splunk Enterprise indexer IP if using a separate machine.
+
+[tcpout]
+defaultGroup = default-autolb-group
+
+[tcpout:default-autolb-group]
+server = 127.0.0.1:9997
+
+[tcpout-server://127.0.0.1:9997]

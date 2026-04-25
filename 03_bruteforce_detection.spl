@@ -1,0 +1,1 @@
+index=main sourcetype=WinEventLog:Security EventCode=4625 | bucket _time span=10m | stats count by _time Account_Name host src_ip | where count>=5 | sort - count

@@ -1,0 +1,1 @@
+index=_internal source=*metrics.log* group=tcpin_connections | stats latest(_time) as last_seen by hostname, sourceHost, destPort | convert ctime(last_seen)

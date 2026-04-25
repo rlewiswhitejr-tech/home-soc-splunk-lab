@@ -1,0 +1,19 @@
+🚨 Home SOC Lab Project: Splunk + Windows Endpoint Monitoring
+
+I built a hands-on Home SOC Lab using Splunk to collect, analyze, and visualize Windows security logs.
+
+This project helped me practice real SOC analyst skills, including:
+
+✅ Windows Event Log ingestion  
+✅ Splunk Universal Forwarder setup  
+✅ Brute-force login detection  
+✅ Suspicious PowerShell monitoring  
+✅ Sysmon process creation analysis  
+✅ Dashboard building  
+✅ Incident report writing  
+
+The biggest lesson: logs alone do not create security. The value comes from turning logs into clear, actionable threat signals that help analysts make decisions.
+
+This lab strengthened my skills in SIEM operations, endpoint monitoring, SPL searches, detection logic, and incident response documentation.
+
+#Cybersecurity #SOCAnalyst #Splunk #SIEM #VeteransInCyber #HomeLab #DetectionEngineering #BlueTeam
